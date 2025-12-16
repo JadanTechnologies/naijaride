@@ -1,0 +1,7 @@
+{
+  "name": "NaijaGo - Ride Hailing",
+  "description": "A Nigerian-focused ride hailing app connecting passengers with Keke, Okada, and Bus drivers using Gemini AI for support and estimations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
